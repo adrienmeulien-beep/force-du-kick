@@ -1,0 +1,24 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "name": "MAIN",
+      "controls": [
+        { "param": "Depth", "widget": "knob" },
+        { "param": "Attack", "widget": "knob" },
+        { "param": "Hold", "widget": "fader" },
+        { "param": "Release", "widget": "knob" },
+        { "param": "Division", "widget": "knob", "overlay": "menu" },
+        { "param": "Offset", "widget": "knob" },
+        { "param": "Time Mode", "widget": "switch" },
+        { "param": "Gain", "widget": "fader" }
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e",
+    "accent": "ffd31145",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  }
+}

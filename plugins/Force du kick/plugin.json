@@ -1,0 +1,29 @@
+{
+  "name": "Force du kick",
+  "manufacturer": "Adrichou",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Ag3E",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Force duck",
+  "knobs": [
+    { "parameter": 1, "label": "Depth" },
+    { "parameter": 2, "label": "Attack" },
+    { "parameter": 4, "label": "Release" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Division" },
+    { "parameter": 6, "label": "Offset" },
+    { "parameter": 7, "label": "Mode" }
+  ],
+  "file32": "VST/force-du-kick-arm32.so",
+  "file64": "VST/force-du-kick-arm64.so",
+  "description": "Tempo-synced stereo ducking with an editable Pumper envelope for Akai Force.",
+  "author": "Adrichou",
+  "url": "",
+  "license": "MIT"
+}
