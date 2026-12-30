@@ -16,6 +16,7 @@ Le plugin est un plugin natif compatible avec l’interface VST 2.4 du [MPC Plug
 - Ducking synchronisé au tempo et à la grille PPQ du projet
 - Pas d’entrée sidechain audio et pas de MIDI pour les effets Force
 - Enveloppe **Pumper DSP** avec Attack, Hold, Release et Depth, contrôlée par les widgets standard
+- Lissage anti-craquement : gain final de 8 ms, attack minimal de 5 ms, release minimal de 20 ms et transitions douces au transport
 - **Time Mode** :
   - `Ms` : Attack et Release en millisecondes
   - `Tempo` : Attack et Release en divisions de note
