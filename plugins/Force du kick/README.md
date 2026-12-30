@@ -1,0 +1,45 @@
+# Force du kick
+
+Plugin insert stéréo de ducking synchronisé au tempo pour **Akai Force**, par **Adrichou**.
+
+## Fonctionnalités
+
+- Moteur de gain piloté par la position PPQ du transport
+- Enveloppe Pumper tactile : Attack, Hold, Release, Depth
+- Attack et Release en millisecondes ou en divisions de note
+- Division de période et offset de grille
+- Presets Pump, Duck, Deep et Manual ms
+- Builds standalone ARM32 et ARM64
+
+Les effets Force ne reçoivent pas de MIDI. Ce plugin utilise le tempo/PPQ du projet comme référence rythmique ; il n’a pas d’entrée sidechain audio.
+
+## Fichiers
+
+- `plugin.json` : manifeste, UID `Ag3E`, mappings des knobs
+- `src/ForceDuKick.cpp` : paramètres, presets et DSP
+- `ui.json` : base de la page MAIN
+- `skins/` : skin tactile personnalisé, page PUMPER avec le widget Envelope et mapping Force 8by1
+- `build/` : sortie de build ignorée par Git
+
+## Build
+
+Avec le [MPC Plugin SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk) cloné :
+
+```bash
+SDK=/chemin/vers/mpc-plugin-builder-sdk
+python3 "$SDK/tools/build.py" "plugins/Force du kick"
+```
+
+## Test simulateur
+
+```bash
+"$SDK/.sdk-tools/host_sim" "plugins/Force du kick/build/native/force-du-kick.so" test --playing --seconds 2 --wav "plugins/Force du kick/build/test.wav"
+```
+
+Résultat local : build ARM32/ARM64 valide, 19 tests host réussis, rendu de ducking vérifié avec Depth 0 et Depth 24.
+
+## Installation
+
+Copier `build/Adrichou - VST - Force du kick/` dans `VST2 Plugins` sur une clé USB ou carte SD. Sur Force 3.11.0, activer **Enable Enhancements** et **External Plugin Support** dans **Preferences → Enhancements (Beta)**.
+
+Le preview SDK ne dessine pas le widget Envelope réel ; vérifier particulièrement le glisser-déposer des handles Pumper sur le matériel Force.
