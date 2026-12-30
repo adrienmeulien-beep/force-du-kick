@@ -8,6 +8,7 @@ Plugin insert stéréo de ducking synchronisé au tempo pour **Akai Force**, par
 - Enveloppe Pumper DSP : Attack, Hold, Release, Depth, accessibles par contrôles standard
 - Lissage anti-craquement : gain final de 8 ms, attack minimal de 5 ms, release minimal de 20 ms et transitions douces au transport
 - Presets cohérents avec l’écran : en mode Tempo, Attack/Release affichent la division et la valeur normalisée entre parenthèses
+- Les contrôles se rafraîchissent automatiquement lors du chargement d’un preset
 - Attack et Release en millisecondes ou en divisions de note
 - Division de période et offset de grille
 - Presets Pump, Duck, Deep et Manual ms

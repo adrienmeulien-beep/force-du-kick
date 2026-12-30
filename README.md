@@ -18,6 +18,7 @@ Le plugin est un plugin natif compatible avec l’interface VST 2.4 du [MPC Plug
 - Enveloppe **Pumper DSP** avec Attack, Hold, Release et Depth, contrôlée par les widgets standard
 - Lissage anti-craquement : gain final de 8 ms, attack minimal de 5 ms, release minimal de 20 ms et transitions douces au transport
 - Presets cohérents avec l’écran : Attack/Release restent des valeurs continues pour le host et affichent la division avec leur valeur normalisée entre parenthèses
+- Les contrôles se rafraîchissent automatiquement lors du chargement d’un preset
 - **Time Mode** :
   - `Ms` : Attack et Release en millisecondes
   - `Tempo` : Attack et Release en divisions de note

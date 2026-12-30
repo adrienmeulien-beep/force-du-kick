@@ -72,15 +72,18 @@ public:
     void prepare(double sampleRate, int maxBlockSize) override
     {
         (void)maxBlockSize;
+        suppressDisplayUpdate_ = true;
         gainSmooth_.setTime(kGainSmoothMs, sampleRate);
         gainSmooth_.snap(dbToGain(get(kGain)));
         reset();
+        suppressDisplayUpdate_ = false;
     }
 
     void reset() override
     {
         master_.snap(dbToGain(get(kGain)));
         depth_.snap(dbToGain(-get(kDepth)));
+        if (!suppressDisplayUpdate_) requestDisplayUpdate();
     }
 
     void process(mpc::ProcessContext& ctx) override
@@ -188,6 +191,7 @@ private:
     mpc::dsp::LinearRamp master_;
     mpc::dsp::LinearRamp depth_;
     mpc::dsp::Smoother gainSmooth_;
+    bool suppressDisplayUpdate_ = false;
 };
 
 MPC_PLUGIN_ENTRY(ForceDuKick)
