@@ -5,7 +5,7 @@ Plugin insert stéréo de ducking synchronisé au tempo pour **Akai Force**, par
 ## Fonctionnalités
 
 - Moteur de gain piloté par la position PPQ du transport
-- Enveloppe Pumper tactile : Attack, Hold, Release, Depth
+- Enveloppe Pumper DSP : Attack, Hold, Release, Depth, accessibles par contrôles standard
 - Attack et Release en millisecondes ou en divisions de note
 - Division de période et offset de grille
 - Presets Pump, Duck, Deep et Manual ms
@@ -18,7 +18,7 @@ Les effets Force ne reçoivent pas de MIDI. Ce plugin utilise le tempo/PPQ du pr
 - `plugin.json` : manifeste, UID `Ag3E`, mappings des knobs
 - `src/ForceDuKick.cpp` : paramètres, presets et DSP
 - `ui.json` : base de la page MAIN
-- `skins/` : skin tactile personnalisé, page PUMPER avec le widget Envelope et mapping Force 8by1
+- `skins/` : interface standard MAIN générée par le SDK et mapping Force 8by1
 - `build/` : sortie de build ignorée par Git
 
 ## Build
@@ -42,4 +42,4 @@ Résultat local : build ARM32/ARM64 valide, 19 tests host réussis, rendu de duc
 
 Copier `build/Adrichou - VST - Force du kick/` dans `VST2 Plugins` sur une clé USB ou carte SD. Sur Force 3.11.0, activer **Enable Enhancements** et **External Plugin Support** dans **Preferences → Enhancements (Beta)**.
 
-Le preview SDK ne dessine pas le widget Envelope réel ; vérifier particulièrement le glisser-déposer des handles Pumper sur le matériel Force.
+L’interface standard **MAIN** est utilisée pour compatibilité Force ; le widget Envelope avancé n’est pas inclus dans cette version.

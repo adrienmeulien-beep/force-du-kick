@@ -7,7 +7,7 @@ Effet de ducking stéréo pour **Akai Force 3.11.0**, par **Adrichou**.
 - Direction de conception et maquettes : validées
 - Plugin natif Akai SDK : implémenté en source
 - Builds ARM32/ARM64 et tests du host simulateur : réussis
-- Test du widget tactile Pumper sur Force : à faire sur le matériel
+- Interface standard MAIN fournie pour compatibilité Force ; test matériel de cette version à faire
 
 Le plugin est un plugin natif compatible avec l’interface VST 2.4 du [MPC Plugin SDK officiel](https://github.com/inmusic-software/mpc-plugin-builder-sdk), pas un VST3 générique.
 
@@ -15,14 +15,14 @@ Le plugin est un plugin natif compatible avec l’interface VST 2.4 du [MPC Plug
 
 - Ducking synchronisé au tempo et à la grille PPQ du projet
 - Pas d’entrée sidechain audio et pas de MIDI pour les effets Force
-- Enveloppe **Pumper tactile** avec Attack, Hold, Release et Depth
+- Enveloppe **Pumper DSP** avec Attack, Hold, Release et Depth, contrôlée par les widgets standard
 - **Time Mode** :
   - `Ms` : Attack et Release en millisecondes
   - `Tempo` : Attack et Release en divisions de note
 - Division de la période, offset et gain master
 - Presets : **Pump**, **Duck**, **Deep**, **Manual ms**
 
-Le graphe arbitraire à huit points de la maquette initiale a été adapté au widget Pumper du SDK, qui permet l’édition tactile des stages du ducking.
+Le widget PUMPER avancé a été retiré de l’interface car il empêchait l’affichage sur Force. Les maquettes restent des références de conception.
 
 ## Maquettes
 
@@ -38,7 +38,7 @@ Le graphe arbitraire à huit points de la maquette initiale a été adapté au w
 
 ![Maquette Courbe libre](docs/mockups/03-courbe-libre.png)
 
-### 04 — Pumper tactile retenu
+### 04 — Pumper tactile, référence de conception
 
 ![Maquette Pumper tactile](docs/mockups/04-pumper-tactile.png)
 
@@ -80,4 +80,4 @@ Copier le dossier produit dans `VST2 Plugins` à la racine d’une clé USB ou d
 3. Activer **External Plugin Support**.
 4. Rescanner les plugins et charger **Force du kick** comme insert.
 
-Le widget Pumper est un composant avancé du SDK : son rendu et ses gestes tactiles doivent être vérifiés sur Force avant distribution.
+L’interface utilise les contrôles standard **MAIN**. Le widget PUMPER avancé n’est pas inclus dans cette version compatible.

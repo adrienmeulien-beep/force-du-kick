@@ -13,15 +13,6 @@
         { "param": "Time Mode", "widget": "switch" },
         { "param": "Gain", "widget": "fader" }
       ]
-    },
-    {
-      "name": "PUMPER",
-      "controls": [
-        { "widget": "text", "text": "Custom Pumper envelope in skins/TUI.json" },
-        { "widget": "text", "text": "Touch Attack / Hold / Release / Depth" },
-        { "widget": "text", "text": "No audio sidechain input" },
-        "empty"
-      ]
     }
   ],
   "style": {
