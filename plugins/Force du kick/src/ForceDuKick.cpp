@@ -155,7 +155,9 @@ public:
         const bool tempoMode = getInt(kTimeMode) == 1;
         if (tempoMode)
         {
-            out = mpc::dsp::divisionName(nearestDivision(plainValue));
+            char buffer[64];
+            std::snprintf(buffer, sizeof(buffer), "%s (%.3f)", mpc::dsp::divisionName(nearestDivision(plainValue)), plainValue);
+            out = buffer;
             return true;
         }
         const float minMs = index == kAttack ? kMinAttackMs : kMinReleaseMs;

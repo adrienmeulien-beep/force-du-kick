@@ -7,6 +7,7 @@ Plugin insert stéréo de ducking synchronisé au tempo pour **Akai Force**, par
 - Moteur de gain piloté par la position PPQ du transport
 - Enveloppe Pumper DSP : Attack, Hold, Release, Depth, accessibles par contrôles standard
 - Lissage anti-craquement : gain final de 8 ms, attack minimal de 5 ms, release minimal de 20 ms et transitions douces au transport
+- Presets cohérents avec l’écran : en mode Tempo, Attack/Release affichent la division et la valeur normalisée entre parenthèses
 - Attack et Release en millisecondes ou en divisions de note
 - Division de période et offset de grille
 - Presets Pump, Duck, Deep et Manual ms
@@ -37,7 +38,7 @@ python3 "$SDK/tools/build.py" "plugins/Force du kick"
 "$SDK/.sdk-tools/host_sim" "plugins/Force du kick/build/native/force-du-kick.so" test --playing --seconds 2 --wav "plugins/Force du kick/build/test.wav"
 ```
 
-Résultat local : build ARM32/ARM64 valide, 20 tests host réussis, rendu de ducking vérifié avec Depth 0 et Depth 24. Le lissage réduit aussi les sauts de gain lors des changements de paramètres.
+Résultat local : build ARM32/ARM64 valide, 20 tests host réussis, rendu de ducking vérifié avec Depth 0 et Depth 24. Le lissage réduit aussi les sauts de gain lors des changements de paramètres. `host_sim dump/state` confirme que Attack/Release restent des valeurs continues et que les presets restaurent leurs valeurs.
 
 ## Installation
 
