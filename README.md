@@ -2,16 +2,19 @@
 
 Effet de ducking stéréo pour **Akai Force 3.11.0**, par **Adrichou**.
 
+![Interface MAIN de Force du kick](docs/screenshot-main.png)
+
+Ducking synchronisé au tempo/PPQ, enveloppe Pumper avec Attack/Hold/Release/Depth, modes ms/tempo, presets synchronisés avec l’écran et lissage anti-craquement.
+
 ## Statut
 
-- Direction de conception et maquettes : validées
-- Plugin natif Akai SDK : implémenté en source
-- Builds ARM32/ARM64 et tests du host simulateur : réussis
-- Interface standard MAIN fournie pour compatibilité Force ; test matériel de cette version à faire
+- Plugin natif Akai SDK pour Force 3.11.0
+- Interface MAIN et rappel des presets testés sur Force
+- Builds ARM32/ARM64, tests du host simulateur et CI : réussis
 
 Le plugin est un plugin natif compatible avec l’interface VST 2.4 du [MPC Plugin SDK officiel](https://github.com/inmusic-software/mpc-plugin-builder-sdk), pas un VST3 générique.
 
-## Fonctionnement validé
+## Fonctionnement
 
 - Ducking synchronisé au tempo et à la grille PPQ du projet
 - Pas d’entrée sidechain audio et pas de MIDI pour les effets Force
